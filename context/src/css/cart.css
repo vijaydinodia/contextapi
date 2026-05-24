@@ -1,0 +1,37 @@
+.cart-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  padding:40px;
+  background:#020617;
+}
+
+.cart-card{
+  background:#111827;
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+  color:white;
+}
+
+.cart-image{
+  width:180px;
+  height:180px;
+  object-fit:contain;
+}
+
+.remove-btn{
+  padding:8px 15px;
+  border:none;
+  border-radius:20px;
+  background:#ef4444;
+  color:white;
+  cursor:pointer;
+}
+
+.total-price{
+  text-align:center;
+  color:white;
+  margin:30px;
+  font-size:22px;
+}

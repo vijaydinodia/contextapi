@@ -1,0 +1,33 @@
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#0f172a;
+  border-bottom:1px solid #1e293b;
+}
+
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#e2e8f0;
+  font-size:17px;
+  letter-spacing:1px;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+.theme-btn{
+  padding:8px 16px;
+  background:#38bdf8;
+  border:none;
+  border-radius:20px;
+  color:white;
+  cursor:pointer;
+}
